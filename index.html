@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magyar Időjárás</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-card">
+        <h2>Időjárás Kereső</h2>
+        
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Írj be egy magyar várost... (pl. Budapest)" value="Budapest">
+            <button id="search-btn">Keresés</button>
+        </div>
+
+        <div class="result-box" id="result-box">
+            <h1 id="city-name">Budapest</h1>
+            <div class="temp" id="temperature">--°C</div>
+            <p id="weather-info">Kattints a keresésre az adatokért!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

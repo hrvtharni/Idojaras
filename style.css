@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    /*background: linear-gradient(135deg, #4b4859, #6a6678);*/
+    background-image: url(img/pexels-photo-1118873.jpg);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.weather-card{
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width:800px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+h2{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.search-box{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+input{
+    flex: 1;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font-size: 14px;
+    outline: none;
+    border: 1px solid transparent;
+    transition: 0.3s;
+}
+
+input:focus{
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+input::placeholder{
+    color: rgba(255, 255, 255, 0.6);
+}
+
+button{
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #ff8a65;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(255, 138, 101, 0.3);
+}
+
+button:hover{
+    background: #ff7043;
+    transform: translateY(-2px);
+}
+
+.result-box{
+    margin-top: 10px;
+}
+
+#city-name{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.temp{
+    font-size: 65px;
+    font-weight: 700px;
+    color: #ffb787;
+    margin: 10px 0;
+    text-shadow: 0 4px 15px rgba(255, 180, 135, 0.3);
+}
+
+#weather-info{
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.3);
+    margin-top: 20px;
+}
